@@ -1,7 +1,5 @@
--- =============================================================
 -- Travel Points Database - Sample Data
 -- CSC 4480 Project Phase 5, Task 2
--- =============================================================
 
 -- LOYALTY_PROGRAM: Core table: bank, airline and hotel loyalty programs
 INSERT INTO loyalty_program VALUES (1, 'Chase Ultimate Rewards', 'BANK');
@@ -67,7 +65,7 @@ INSERT INTO airline VALUES (208, 'KLM Royal Dutch Airlines', 'SkyTeam', 11);
 INSERT INTO airline VALUES (209, 'British Airways', 'oneworld', 12);
 INSERT INTO airline VALUES (211, 'JetBlue Airways', null, 14);
 
--- POINT_BALANCE: Point balance snapshots (4017-4018 are older snapshots to show history)
+-- POINT_BALANCE: Point balance snapshots 
 INSERT INTO point_balance VALUES (4001, 1001, 1, 142500, '01-NOV-2026');
 INSERT INTO point_balance VALUES (4002, 1001, 12, 18200, '01-NOV-2026');
 INSERT INTO point_balance VALUES (4003, 1002, 2, 96000, '01-NOV-2026');
@@ -80,6 +78,11 @@ INSERT INTO point_balance VALUES (4012, 1008, 9, 23400, '01-NOV-2026');
 INSERT INTO point_balance VALUES (4016, 1012, 1, 188000, '01-NOV-2026');
 INSERT INTO point_balance VALUES (4017, 1001, 1, 97500, '01-AUG-2026');
 INSERT INTO point_balance VALUES (4018, 1003, 3, 135400, '01-AUG-2026');
+-- Phase 6 additions 
+INSERT INTO point_balance VALUES (4019, 1004, 1, 30000, '01-NOV-2026');
+INSERT INTO point_balance VALUES (4020, 1005, 8, 61300, '01-NOV-2026');
+INSERT INTO point_balance VALUES (4021, 1012, 6, 48000, '01-NOV-2026');
+INSERT INTO point_balance VALUES (4022, 1012, 16, 41000, '01-NOV-2026');
 
 -- TRANSFER_PARTNER: Transfer partners (ratio = points received per point sent, approximate as of 2026)
 INSERT INTO transfer_partner VALUES (1, 6, 1.00);
@@ -120,6 +123,10 @@ INSERT INTO ticket VALUES (3008, 2012, 205, 104, 107, '02-AUG-2026', '29-MAY-202
 INSERT INTO ticket VALUES (3009, 2014, 203, 101, 106, '06-OCT-2026', '12-SEP-2026', 'ECONOMY', 264.30, 1013);
 INSERT INTO ticket VALUES (3010, 2016, 201, 105, 112, '15-NOV-2026', '20-JUL-2026', 'BUSINESS', 6475.00, 5130);
 INSERT INTO ticket VALUES (3013, 2002, 208, 102, 110, '04-FEB-2027', '08-NOV-2026', 'PREMIUM', 1450.00, 3639);
+-- Phase 6 additions 
+INSERT INTO ticket VALUES (3014, 2014, 207, 102, 109, '22-OCT-2026', '30-AUG-2026', 'ECONOMY', 712.40, 3624);
+INSERT INTO ticket VALUES (3015, 2016, 202, 102, 113, '09-SEP-2026', '15-JUN-2026', 'ECONOMY', 968.00, 4280);
+INSERT INTO ticket VALUES (3016, 2011, 208, 102, 110, '03-NOV-2026', '01-AUG-2026', 'BUSINESS', 3880.00, 3639);
 
 -- AWARD_AVAILABILITY: Award seats observed (program may differ from the operating airline)
 INSERT INTO award_availability VALUES (5001, 209, 12, 101, 108, '15-MAR-2027', 'ECONOMY', 22750, 245.80, '10-NOV-2026');
@@ -133,6 +140,14 @@ INSERT INTO award_availability VALUES (5010, 203, 8, 101, 113, '12-JUN-2027', 'B
 INSERT INTO award_availability VALUES (5011, 205, 9, 104, 107, '18-FEB-2027', 'ECONOMY', 7500, 5.60, '05-NOV-2026');
 INSERT INTO award_availability VALUES (5012, 203, 9, 102, 104, '25-FEB-2027', 'FIRST', 32500, 5.60, '05-NOV-2026');
 INSERT INTO award_availability VALUES (5014, 201, 10, 105, 112, '01-APR-2027', 'BUSINESS', 75000, 66.20, '04-NOV-2026');
+-- Phase 6 additions 
+INSERT INTO award_availability VALUES (5015, 203, 8, 102, 108, '22-MAR-2027', 'BUSINESS', 57500, 5.60, '12-NOV-2026');
+INSERT INTO award_availability VALUES (5016, 202, 7, 102, 108, '29-MAR-2027', 'BUSINESS', 150000, 5.60, '12-NOV-2026');
+INSERT INTO award_availability VALUES (5017, 201, 6, 103, 108, '05-APR-2027', 'BUSINESS', 88000, 5.60, '12-NOV-2026');
+INSERT INTO award_availability VALUES (5018, 207, 11, 102, 109, '10-MAR-2027', 'ECONOMY', 25000, 198.30, '12-NOV-2026');
+INSERT INTO award_availability VALUES (5019, 202, 11, 102, 113, '17-MAY-2027', 'ECONOMY', 30000, 5.60, '12-NOV-2026');
+INSERT INTO award_availability VALUES (5020, 211, 14, 102, 104, '19-FEB-2027', 'ECONOMY', 9800, 5.60, '12-NOV-2026');
+INSERT INTO award_availability VALUES (5021, 205, 9, 104, 107, '25-FEB-2027', 'BUSINESS', 25000, 5.60, '12-NOV-2026');
 
 -- REWARD: Points earned from tickets
 INSERT INTO reward VALUES (6001, 3001, 12, 4200, 'FLIGHT');
@@ -147,6 +162,9 @@ INSERT INTO reward VALUES (6011, 3007, 2, 25600, 'CARD_SPEND');
 INSERT INTO reward VALUES (6012, 3008, 9, 2556, 'FLIGHT');
 INSERT INTO reward VALUES (6014, 3010, 1, 51800, 'CARD_SPEND');
 INSERT INTO reward VALUES (6015, 3010, 6, 5000, 'BONUS');
+-- Phase 6 additions
+INSERT INTO reward VALUES (6016, 3015, 1, 3872, 'CARD_SPEND');
+INSERT INTO reward VALUES (6017, 3016, 2, 19400, 'CARD_SPEND');
 
 COMMIT;
 
